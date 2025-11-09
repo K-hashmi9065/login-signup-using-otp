@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "365157287211",
+    "project_id": "login-signup-using-otp-demo",
+    "storage_bucket": "login-signup-using-otp-demo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365157287211:android:2c30ccef5da8d19d5cf16e",
+        "android_client_info": {
+          "package_name": "com.example.login_signup_using_otp_demo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "365157287211-g3okob4u89db7b4qe1eeesr7ljkiquqv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.login_signup_using_otp_demo",
+            "certificate_hash": "fd19ccdc62394a1b8032573aac9f706c062f5ec0"
+          }
+        },
+        {
+          "client_id": "365157287211-r5ft618bc8f5j06jha4uhq17qju6p44g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADPz-V1ATgbV-khri1WK0NrU7ozYtYkok"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "365157287211-r5ft618bc8f5j06jha4uhq17qju6p44g.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "365157287211-obeu34vrhlalegfpke48i705juqpkjvn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.loginSignupUsingOtpDemo"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
